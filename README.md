@@ -168,6 +168,14 @@ flutter build apk
 flutter build ios
 
 
+
+''Images
+<img width="1080" height="2280" alt="Screenshot_1762622763" src="https://github.com/user-attachments/assets/4136c196-959c-4338-b7d0-25a3f0abdff5" />
+<img width="1080" height="2280" alt="Screenshot_1762622754" src="https://github.com/user-attachments/assets/15a1b297-2c85-4410-bcec-66da604c1458" />
+<img width="1080" height="2280" alt="Screenshot_1762622745" src="https://github.com/user-attachments/assets/a0702f7f-75aa-4fc9-bed7-c9d0ef9dd68f" />
+<img width="1080" height="2280" alt="Screenshot_1762622773" src="https://github.com/user-attachments/assets/0c4f365b-667d-480a-bd76-eaeec7071af1" />
+
+
 This project is created as a task demonstration.
 
 ## Author
